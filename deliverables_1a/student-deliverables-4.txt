@@ -1,0 +1,20 @@
+RDS Security Group
+
+-The inbound rule for the MySQL Database (which is TCP 3306) exists so the EC2 can access the database. 
+-The App on the EC2 breaks if it cannot connect to the database. All user inputted noted cannot be stored and accessed.
+-Broader access is forbidden because if we let anyone on the internet connect to the database there is a potential to steal data or attack the database.
+
+EC2 Security Group
+
+-The inbound rule for the EC2 (http 80) exists so people using the internet can access the web app.
+-If removed, the app on the website can't be used.
+-Broader access isn't forbidden. It's meant to be used by anyone who wants to visit the site.
+
+-The inbound rule (SSH 22) exists so we can SSH into the instance for troubleshooting.
+-If removed we cant SSH into it.
+-Broader access is forbidden and restricted to our IP because SSH access is administrative. Only I the administrator and coworkers with permission should have it, not the entire internet.
+
+IAM Role
+-This role exists because EC2 instances need credentials to speak to the Secrets Manager.
+-Why it can read this secret is because the inline policy grants permission. It gives temporary credentials to the EC2 instance. 
+-It cannot read other secrets because the policy uses a specific type of access that of course follows least privilege. The role can only access what it is given access to.

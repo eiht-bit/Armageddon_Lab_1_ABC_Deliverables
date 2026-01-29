@@ -1,0 +1,31 @@
+Reflection Questions
+A) Why might Parameter Store still exist alongside Secrets Manager?
+The Parameter Store is for the non‑secret configurations which are the endpoints, the ports and the flags. The Secrets Manager are for the secrets which are the passwords. Using both separates the configurations from the credentials. 
+
+B) What breaks first during secret rotation?
+The application breaks first. 
+
+C) Why should alarms be based on symptoms instead of causes?
+Symptoms let you know that the users are affected. Causes don't necessarily impact the users.
+
+D) How does this lab reduce mean time to recovery?
+Because during an incident you can read the logs and fix the exact issue instead of looking for what the problem is. 
+
+E) What would you automate next?
+What I would automate next once I'm a proficient Architect or Engineer, would be a recovery program to fix what's broken. For example a code to fix the security if for whatever reason if happen to change. Even though i honestly don't see the likely hood of that happening. Unless someone accidently changed it. 
+
+Incident Report (Technical Answers)
+What failed?
+The connection between the EC2 app and the database.
+
+How was it detected?
+CloudWatch Logs captured it. The CloudWatch Alarm lab‑db‑connection‑failure triggered when the log events reached its threshold of 3 events in 5 minutes. Then the SNS sent me an email alert.
+
+Root cause?
+I changed the security group inbound rule for database. I changed it from the ec2 security group to the default security group in AWS.
+
+Time to recovery?
+it takes around 5 minutes at most for the alarm to trigger, then simulating me gong through the logs and restoring the sg rule add another 3 minutes. 
+
+To reduce MTTR I would go to go to CloudWatch and create a customized dashboards.
+To prevent recurrences i guess I would make a Json policy to prevent the security group from being changed.

@@ -1,0 +1,63 @@
+[0m[1maws_ssm_parameter.success_db_name_param: Refreshing state... [id=/lab/db/name][0m
+[0m[1maws_cloudwatch_log_group.success_log_group01: Refreshing state... [id=/aws/ec2/lab-rds-app][0m
+[0m[1maws_iam_role.success_ec2_role01: Refreshing state... [id=success-ec2-role01][0m
+[0m[1maws_sns_topic.success_sns_topic01: Refreshing state... [id=arn:aws:sns:us-east-1:752415625288:success-db-incidents][0m
+[0m[1maws_secretsmanager_secret.success_db_secret01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:752415625288:secret:lab/rds/mysqld-NGLS7F][0m
+[0m[1maws_vpc.success_vpc01: Refreshing state... [id=vpc-03825d903d9c76386][0m
+[0m[1maws_eip.success_nat_eip01: Refreshing state... [id=eipalloc-0f3012076d609f8c0][0m
+[0m[1maws_sns_topic_subscription.success_sns_sub01: Refreshing state... [id=arn:aws:sns:us-east-1:752415625288:success-db-incidents:933cb1c9-30f1-4b71-b4bc-8384954ec7e6][0m
+[0m[1maws_cloudwatch_metric_alarm.success_db_alarm01: Refreshing state... [id=success-db-connection-failure][0m
+[0m[1maws_iam_role_policy.success_lab1b_policy: Refreshing state... [id=success-ec2-role01:success-lab1b-params-logs-policy][0m
+[0m[1maws_iam_instance_profile.success_instance_profile01: Refreshing state... [id=success-instance-profile01][0m
+[0m[1maws_iam_role_policy.success_lab1a_policy: Refreshing state... [id=success-ec2-role01:success-lab1a-secrets-policy][0m
+[0m[1maws_internet_gateway.success_igw01: Refreshing state... [id=igw-008b360f6859ec42f][0m
+[0m[1maws_route_table.success_public_rt01: Refreshing state... [id=rtb-0183bf405cf993c62][0m
+[0m[1maws_route_table.success_private_rt01: Refreshing state... [id=rtb-0ece5b3b7ba9e6dcf][0m
+[0m[1maws_security_group.success_rds_sg01: Refreshing state... [id=sg-0927ab21be0ec31f7][0m
+[0m[1maws_security_group.success_ec2_sg01: Refreshing state... [id=sg-094596e13bc36b0e2][0m
+[0m[1maws_subnet.success_public_subnets[0]: Refreshing state... [id=subnet-036997b1a96784c1e][0m
+[0m[1maws_subnet.success_private_subnets[1]: Refreshing state... [id=subnet-01bf73f203f144dbe][0m
+[0m[1maws_subnet.success_private_subnets[0]: Refreshing state... [id=subnet-0dc156e85f3078601][0m
+[0m[1maws_subnet.success_public_subnets[1]: Refreshing state... [id=subnet-0d5bee9e44ddd9305][0m
+[0m[1maws_route.success_public_default_route: Refreshing state... [id=r-rtb-0183bf405cf993c621080289494][0m
+[0m[1maws_vpc_security_group_egress_rule.success_rds_egress: Refreshing state... [id=sgr-09721fbc6b43166ab][0m
+[0m[1maws_vpc_security_group_ingress_rule.success_ec2_http_ingress: Refreshing state... [id=sgr-05fe1f50ed226d6be][0m
+[0m[1maws_vpc_security_group_ingress_rule.success_rds_ingress: Refreshing state... [id=sgr-0c6eca52e655f2347][0m
+[0m[1maws_vpc_security_group_egress_rule.success_ec2_egress: Refreshing state... [id=sgr-09cbaafc29379d54a][0m
+[0m[1maws_vpc_security_group_ingress_rule.success_ec2_ssh_ingress: Refreshing state... [id=sgr-0f1015caacbfd4892][0m
+[0m[1maws_route_table_association.success_private_rta[0]: Refreshing state... [id=rtbassoc-03cc851ac35d3628f][0m
+[0m[1maws_route_table_association.success_private_rta[1]: Refreshing state... [id=rtbassoc-033cca191882830af][0m
+[0m[1maws_db_subnet_group.success_rds_subnet_group01: Refreshing state... [id=success-rds-subnet-group01][0m
+[0m[1maws_route_table_association.success_public_rta[0]: Refreshing state... [id=rtbassoc-0835c9a27b5dc612f][0m
+[0m[1maws_nat_gateway.success_nat01: Refreshing state... [id=nat-086ecf35070b7cc12][0m
+[0m[1maws_instance.success_ec201: Refreshing state... [id=i-09bf28696250bb28d][0m
+[0m[1maws_route_table_association.success_public_rta[1]: Refreshing state... [id=rtbassoc-00bc13418410c7c8c][0m
+[0m[1maws_route.success_private_default_route: Refreshing state... [id=r-rtb-0ece5b3b7ba9e6dcf1080289494][0m
+[0m[1maws_db_instance.success_rds01: Refreshing state... [id=db-3VGXCIZKNF4JQFNDZTOIFB2UXU][0m
+[0m[1maws_ssm_parameter.success_db_port_param: Refreshing state... [id=/lab/db/port][0m
+[0m[1maws_ssm_parameter.success_db_endpoint_param: Refreshing state... [id=/lab/db/endpoint][0m
+[0m[1maws_secretsmanager_secret_version.success_db_secret_version01: Refreshing state... [id=arn:aws:secretsmanager:us-east-1:752415625288:secret:lab/rds/mysqld-NGLS7F|terraform-20260127174213928500000002][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+[0m[1m[32m
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0msuccess_ec2_instance_id = "i-09bf28696250bb28d"
+success_ec2_public_ip = "34.228.208.115"
+success_log_group_name = "/aws/ec2/lab-rds-app"
+success_private_subnet_ids = [
+  "subnet-0dc156e85f3078601",
+  "subnet-01bf73f203f144dbe",
+]
+success_public_subnet_ids = [
+  "subnet-036997b1a96784c1e",
+  "subnet-0d5bee9e44ddd9305",
+]
+success_rds_endpoint = "success-rds01.c8d468iwo5kg.us-east-1.rds.amazonaws.com"
+success_sns_topic_arn = "arn:aws:sns:us-east-1:752415625288:success-db-incidents"
+success_vpc_id = "vpc-03825d903d9c76386"

@@ -1,0 +1,167 @@
+{
+    "Reservations": [
+        {
+            "ReservationId": "r-038667467c9024cd3",
+            "OwnerId": "752415625288",
+            "Groups": [],
+            "Instances": [
+                {
+                    "Architecture": "x86_64",
+                    "BlockDeviceMappings": [
+                        {
+                            "DeviceName": "/dev/xvda",
+                            "Ebs": {
+                                "AttachTime": "2026-01-16T22:25:16+00:00",
+                                "DeleteOnTermination": true,
+                                "Status": "attached",
+                                "VolumeId": "vol-06c8a43a583d409cf"
+                            }
+                        }
+                    ],
+                    "ClientToken": "63edc898-aa7e-41e4-93ee-04d0228a227e",
+                    "EbsOptimized": true,
+                    "EnaSupport": true,
+                    "Hypervisor": "xen",
+                    "IamInstanceProfile": {
+                        "Arn": "arn:aws:iam::752415625288:instance-profile/lab-ec2-secrets-role",
+                        "Id": "AIPA26L3XKBEKWIQMSGLR"
+                    },
+                    "NetworkInterfaces": [
+                        {
+                            "Association": {
+                                "IpOwnerId": "amazon",
+                                "PublicDnsName": "ec2-54-159-245-250.compute-1.amazonaws.com",
+                                "PublicIp": "54.159.245.250"
+                            },
+                            "Attachment": {
+                                "AttachTime": "2026-01-16T22:25:15+00:00",
+                                "AttachmentId": "eni-attach-0d2ec66eb9cf2a45e",
+                                "DeleteOnTermination": true,
+                                "DeviceIndex": 0,
+                                "Status": "attached",
+                                "NetworkCardIndex": 0
+                            },
+                            "Description": "",
+                            "Groups": [
+                                {
+                                    "GroupId": "sg-071080c67ec6cc35e",
+                                    "GroupName": "lab-ec2-sg"
+                                }
+                            ],
+                            "Ipv6Addresses": [],
+                            "MacAddress": "0a:ff:f8:83:3e:4d",
+                            "NetworkInterfaceId": "eni-003fb7397af202819",
+                            "OwnerId": "752415625288",
+                            "PrivateDnsName": "ip-172-31-25-212.ec2.internal",
+                            "PrivateIpAddress": "172.31.25.212",
+                            "PrivateIpAddresses": [
+                                {
+                                    "Association": {
+                                        "IpOwnerId": "amazon",
+                                        "PublicDnsName": "ec2-54-159-245-250.compute-1.amazonaws.com",
+                                        "PublicIp": "54.159.245.250"
+                                    },
+                                    "Primary": true,
+                                    "PrivateDnsName": "ip-172-31-25-212.ec2.internal",
+                                    "PrivateIpAddress": "172.31.25.212"
+                                }
+                            ],
+                            "SourceDestCheck": true,
+                            "Status": "in-use",
+                            "SubnetId": "subnet-068d9afbc3e786164",
+                            "VpcId": "vpc-01844bdad310177c3",
+                            "InterfaceType": "interface",
+                            "Operator": {
+                                "Managed": false
+                            }
+                        }
+                    ],
+                    "RootDeviceName": "/dev/xvda",
+                    "RootDeviceType": "ebs",
+                    "SecurityGroups": [
+                        {
+                            "GroupId": "sg-071080c67ec6cc35e",
+                            "GroupName": "lab-ec2-sg"
+                        }
+                    ],
+                    "SourceDestCheck": true,
+                    "Tags": [
+                        {
+                            "Key": "Name",
+                            "Value": "lab-ec2-app"
+                        }
+                    ],
+                    "VirtualizationType": "hvm",
+                    "CpuOptions": {
+                        "CoreCount": 1,
+                        "ThreadsPerCore": 2
+                    },
+                    "CapacityReservationSpecification": {
+                        "CapacityReservationPreference": "open"
+                    },
+                    "HibernationOptions": {
+                        "Configured": false
+                    },
+                    "MetadataOptions": {
+                        "State": "applied",
+                        "HttpTokens": "required",
+                        "HttpPutResponseHopLimit": 2,
+                        "HttpEndpoint": "enabled",
+                        "HttpProtocolIpv6": "disabled",
+                        "InstanceMetadataTags": "disabled"
+                    },
+                    "EnclaveOptions": {
+                        "Enabled": false
+                    },
+                    "BootMode": "uefi-preferred",
+                    "PlatformDetails": "Linux/UNIX",
+                    "UsageOperation": "RunInstances",
+                    "UsageOperationUpdateTime": "2026-01-16T22:25:15+00:00",
+                    "PrivateDnsNameOptions": {
+                        "HostnameType": "ip-name",
+                        "EnableResourceNameDnsARecord": true,
+                        "EnableResourceNameDnsAAAARecord": false
+                    },
+                    "MaintenanceOptions": {
+                        "AutoRecovery": "default",
+                        "RebootMigration": "default"
+                    },
+                    "CurrentInstanceBootMode": "uefi",
+                    "NetworkPerformanceOptions": {
+                        "BandwidthWeighting": "default"
+                    },
+                    "Operator": {
+                        "Managed": false
+                    },
+                    "InstanceId": "i-07db3ef50ddab5823",
+                    "ImageId": "ami-07ff62358b87c7116",
+                    "State": {
+                        "Code": 16,
+                        "Name": "running"
+                    },
+                    "PrivateDnsName": "ip-172-31-25-212.ec2.internal",
+                    "PublicDnsName": "ec2-54-159-245-250.compute-1.amazonaws.com",
+                    "StateTransitionReason": "",
+                    "KeyName": "lab-key",
+                    "AmiLaunchIndex": 0,
+                    "ProductCodes": [],
+                    "InstanceType": "t3.micro",
+                    "LaunchTime": "2026-01-16T22:25:15+00:00",
+                    "Placement": {
+                        "AvailabilityZoneId": "use1-az4",
+                        "GroupName": "",
+                        "Tenancy": "default",
+                        "AvailabilityZone": "us-east-1d"
+                    },
+                    "Monitoring": {
+                        "State": "disabled"
+                    },
+                    "SubnetId": "subnet-068d9afbc3e786164",
+                    "VpcId": "vpc-01844bdad310177c3",
+                    "PrivateIpAddress": "172.31.25.212",
+                    "PublicIpAddress": "54.159.245.250"
+                }
+            ]
+        }
+    ]
+}

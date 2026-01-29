@@ -1,0 +1,3 @@
+2A. is it's restricted to the inbound rule of security group That way only the web app can gain access to the database 	and not the Internet or anyone else. 
+2B. 3306 port 
+2C. The Secrets Manager is safer than storing information in the user data where shady people can gain access to the code and the sensitive data if it is put on git hub or gets access to the ec2.
